@@ -88,10 +88,10 @@ public:
   }
 };
 
-const char* WIFI_SSID = "HiFiNET-WHM5G";
-const char* WIFI_PASSWORD = "hifinet-990721";
+const char* WIFI_SSID = "YOUR WIFI USERNAME";
+const char* WIFI_PASSWORD = "YOUR WIFI PASSOWRD";
 
-const char* SERVER_URL = "http://192.168.0.63:8888";
+const char* SERVER_URL = "YOUR COMPUTERS IP ADDRESS";
 
 LGFX lcd;
 
